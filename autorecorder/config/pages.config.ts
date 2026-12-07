@@ -156,6 +156,10 @@ export const PAGES = definePages([
     endLine: 32,
     extraTabs: [{ filePath: 'my-copilot-app/src/pages/HeadlessThreadsApp.vue', startLine: 1, endLine: 20 }, { filePath: 'my-copilot-app/server.threads.ts', startLine: 1, endLine: 52 }],
     prompt: 'Hi, start a new thread about tide pools.',
+    // HARNESS (2026-12-07): on the Intelligence runtime the /run request closes ~1s after send and the reply
+    // streams over the realtime channel, so "run ended + quiet screen" fired while the chat was still busy
+    // (stop button, tool calls streaming). Wait longer before calling the run empty; no reply still fails.
+    timeouts: { runQuietMs: 60000 },
   },
   {
     id: 'tool-based',
