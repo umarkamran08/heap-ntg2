@@ -1,0 +1,9 @@
+{
+ "text": "So the quickstart should connect a Vue app to Antigravity, it only sets up the built in agent, and the Antigravity part you have to guess.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 9.102,
+ "file": "9828009c3130507baa0ab3fcf7ccd08c.mp3",
+ "clip": "ANTIGRAVITY-vue-01-Quickstart",
+ "at": "notepad"
+}

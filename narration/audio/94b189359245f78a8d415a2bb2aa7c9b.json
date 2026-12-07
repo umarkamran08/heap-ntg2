@@ -1,0 +1,9 @@
+{
+ "text": "It does answer, but only because of the agent wiring I added myself.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 4.923,
+ "file": "94b189359245f78a8d415a2bb2aa7c9b.mp3",
+ "clip": "ANTIGRAVITY-vue-01-Quickstart",
+ "at": "result"
+}
