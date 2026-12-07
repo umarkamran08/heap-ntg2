@@ -6,8 +6,8 @@ Stack: `@copilotkit/vue`/`runtime` 1.91.0 (npm latest, CI 2026-12-07), `vue` 3.5
 
 ### [Quickstart](https://docs.copilotkit.ai/vue/google-antigravity/quickstart)
 **#9 The Vue quickstart only wires CopilotKit's own BuiltInAgent; no step connects an Antigravity agent.**
-- **Doc:** https://docs.copilotkit.ai/vue/google-antigravity/quickstart (the sidebar's Quickstart, `/vue/google-antigravity`, shows the same page). The only runtime is `server.ts` with `default: new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`, and the callout says "If you already have a LangGraph, CrewAI, Mastra, ADK, Pydantic AI, or other agent, use your framework's quickstart for the runtime wiring so it registers your agent instead." This is that framework's quickstart.
-- **Result:** the published steps run (re-checked 2026-11-18: `npx tsx server.ts` with an OpenAI key streams a reply), but the chat talks to CopilotKit's own OpenAI agent. There is no Antigravity backend, no `pip install ag-ui-antigravity`, no `HttpAgent` and no Gemini key anywhere on the page, so a reader can't get a Vue app on an Antigravity agent. **Confirmed by harness:** `server.antigravity.ts` (HttpAgent -> own Antigravity backend) is the harness's own guess.
+- **Doc:** https://docs.copilotkit.ai/vue/google-antigravity/quickstart (the sidebar's Quickstart, `/vue/google-antigravity`, shows the same page). The only runtime is `server.ts` with `default: new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`, and the callout says "If you already have a LangChain, CrewAI, Mastra, ADK, Pydantic AI, or other agent, use your framework's quickstart for the runtime wiring so it registers your agent instead." This is that framework's quickstart.
+- **Result:** the published steps run (re-checked 2026-11-18: `npx tsx server.ts` with an OpenAI key streams a reply), but the chat talks to CopilotKit's own OpenAI agent. The runtime side (`HttpAgent` from `@ag-ui/client`) is in the linked Copilot Runtime guide; the missing piece is the Antigravity agent server: no Antigravity backend, no `pip install ag-ui-antigravity` and no Gemini key anywhere on the page, so a reader can't get a Vue app on an Antigravity agent (re-checked 2026-12-07). **Confirmed by harness:** `server.antigravity.ts` (HttpAgent -> own Antigravity backend) is the harness's own guess.
 
 ### [Render agent state in your app](https://docs.copilotkit.ai/vue/google-antigravity/shared-state/rendering-in-app)
 **#30 The page's own test ("mark the prototype item as done") can't work: no backend code, and the Shared State agent it relies on can only write notes.**
@@ -29,12 +29,10 @@ Stack: `@copilotkit/vue`/`runtime` 1.91.0 (npm latest, CI 2026-12-07), `vue` 3.5
 - #11 Prebuilt Components: runtime-url="/api/copilotkit" is relative, 404 on a Vite app (same as other Vue pages)
 - #12 Slots (Subcomponents): disclaimer slot snippet uses CopilotChatInput without importing it; other snippets are template fragments (CustomMessageView, CustomToolbarAction undefined)
 - #13 Fully Headless UI: same unregistered my-agent id / relative runtime-url as Prebuilt Components
-- #15 Inspector: only code block for disabling Inspector is React (<CopilotKit enableInspector>), Vue gets one prose line
 - #17 Headless Threads: sidebar uses class="flex" (Tailwind) with no Tailwind setup on the page
 - #48 Threads Drawer: page shows no runtime code for Intelligence and agent-id="support" is never registered; public-license-key="ck_pub_..." is a placeholder (not needed once the runtime has CPK_INTELLIGENCE_API_KEY)
 - #49 Headless Threads: server.ts uses agent and verifyAppSession without defining them and registers only default, while App.vue uses agent-id="my-agent"
 - #18 Components as Tools: imports zod but no install step adds it (present only transitively)
-- Sub-Agents: links /vue/google-antigravity/shared-state/streaming, which now 404s (dead link, seen 2026-11-23)
 - #20 Tool Rendering: WeatherToolCard reads parameters.city, backend arg is location: card shows result JSON with no city name
 - #23 MCP Apps: runtime `mcpApps` server url is the placeholder `https://mcp.example.com/mcp`; with a real MCP server (Excalidraw) the app renders in the chat (re-checked 2026-11-12)
 - #24 MCP Apps: server snippet: `agent` never defined

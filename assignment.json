@@ -175,7 +175,7 @@
     "note": [
      "antigravity vue quickstart should hook a vue app up to an antigravity agent",
      "it only wires copilotkits own builtinagent with an openai model",
-     "no step connects an antigravity agent,no backend no pip install no httpagent",
+     "no step gives an antigravity agent server,no backend no pip install,the httpagent wiring is only in the linked runtime guide",
      "and the callout says if u already have an agent use ur frameworks quickstart,thats this page",
      "so i had to wire the antigravity agent into the runtime myself"
     ]
@@ -814,9 +814,7 @@
    "docPath": "inspector",
    "reachable": "sidebar",
    "status": "✅",
-   "findings": [
-    15
-   ],
+   "findings": [],
    "notes": [],
    "block": null,
    "links": [
