@@ -27,7 +27,7 @@
   },
   {
    "at": "+",
-   "text": "There's the package file, and the server with the built in agent, just like the page has it."
+   "text": "Then there's the package file, and the server with the built in agent, umm, all just like the page has it, I didn't change anything in there."
   },
   {
    "at": "added",
@@ -40,6 +40,10 @@
   {
    "at": "+",
    "text": "So apart from that one agent file, uh, it's exactly what the page gives you."
+  },
+  {
+   "at": "+",
+   "text": "No extra packages, no config tweaks, umm, nothing else I had to add to get it going."
   },
   {
    "at": "demo",
