@@ -218,7 +218,7 @@ export const PAGES = definePages([
     demo: { render: { selector: 'button:has-text("Approve and run")', timeoutMs: 90000, required: 'no approval card rendered' }, click: { selector: 'button:has-text("Approve and run")', missing: 'approve button never showed' } } },
   { id: 'webmcp', name: 'WebMCP (Vue)', videoName: 'WebMcp', docPath: 'webmcp', route: '/webmcp',
     ideFile: 'my-copilot-app/src/components/v4/webmcp/OrderSearch.vue', startLine: 1, endLine: 21,
-    extraTabs: [{ filePath: 'my-copilot-app/src/pages/WebmcpApp.vue', startLine: 1, endLine: 11, addedText: '// HARNESS: the WebMCP page shows OrderSearch.vue only ("must run inside your existing CopilotKitProvider"); provider + chat from the quickstart.' }],
+    extraTabs: [{ filePath: 'my-copilot-app/src/pages/WebmcpApp.vue', startLine: 1, endLine: 11, addedText: '// HARNESS: the WebMCP page shows OrderSearch.vue ("must run inside your existing CopilotKitProvider") and, under "Expose every tool", the provider with :defaultWebMCPTools="true"; chat from the quickstart.' }],
     prompt: 'Use the searchOrders tool to find my open orders.', waitAfterPromptMs: 5000 },
   { id: 'subagents', shape: 'doc', name: 'Sub-Agents (Vue)', videoName: 'SubAgents', docPath: 'multi-agent/subagents', route: '/subagents',
     ideFile: 'backend/agents/subagents.py', startLine: 1, endLine: 112,

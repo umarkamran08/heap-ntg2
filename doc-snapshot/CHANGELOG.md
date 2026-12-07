@@ -69,6 +69,12 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-11-29 (, inspector)
 
+## 2026-12-07 (webmcp, shared-state, shared-state/agent-readonly)
+
+- webmcp: HIGH code, structure (+111 / -28)
+- shared-state: LOW prose (+1 / -1)
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+
 ## 2026-12-04 (quickstart)
 
 - quickstart: LOW prose (+1 / -1)
