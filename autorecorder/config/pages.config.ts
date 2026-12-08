@@ -61,7 +61,7 @@ export const PAGES = definePages([
     prompt: 'Please remember that my favourite colour is green.',
   },
   {
-    id: 'shared-state-rendering', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'shared-state-rendering', shape: 'doc', findingFlow: 'v2', // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Render agent state in your app (Vue)',
     videoName: 'SharedStateRendering',
     docPath: 'shared-state/rendering-in-app',
@@ -224,7 +224,7 @@ export const PAGES = definePages([
     ideFile: 'my-copilot-app/src/components/v4/webmcp/OrderSearch.vue', startLine: 1, endLine: 21,
     extraTabs: [{ filePath: 'my-copilot-app/src/pages/WebmcpApp.vue', startLine: 1, endLine: 11, addedText: '// HARNESS: the WebMCP page shows OrderSearch.vue ("must run inside your existing CopilotKitProvider") and, under "Expose every tool", the provider with :defaultWebMCPTools="true"; chat from the quickstart.' }],
     prompt: 'Use the searchOrders tool to find my open orders.', waitAfterPromptMs: 5000 },
-  { id: 'subagents', shape: 'doc', name: 'Sub-Agents (Vue)', videoName: 'SubAgents', docPath: 'multi-agent/subagents', route: '/subagents',
+  { id: 'subagents', shape: 'doc', findingFlow: 'v2', name: 'Sub-Agents (Vue)', videoName: 'SubAgents', docPath: 'multi-agent/subagents', route: '/subagents',
     ideFile: 'backend/agents/subagents.py', startLine: 1, endLine: 112,
     extraTabs: [{ filePath: 'backend/agents/_common.py', startLine: 1, endLine: 20 }, { filePath: 'my-copilot-app/src/pages/SubagentsApp.vue', startLine: 1, endLine: 11 }],
     prompt: 'Write a short paragraph about why the sky is blue.', waitAfterPromptMs: 10000,
