@@ -19,7 +19,7 @@ Docs QA harness for CopilotKit + Google Antigravity (vue): https://docs.copilotk
 
 ## This repo
 
-- GitHub: `MMMustafakamran/heap-ntg2` (branch `main`).
+- GitHub: `umarkamran08/heap-ntg2` (branch `main`).
 - Ports (never 3000 / 8000):
   - **5140**: frontend (Vite)
   - **8140**: runtime (server.antigravity.ts)
