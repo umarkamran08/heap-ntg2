@@ -1,6 +1,6 @@
 # Findings — Antigravity-vue
 Open doc defects only. A finding is proposed first and added only after the owner approves it (Claude Code proposes after the daily review and the owner approves locally: `.qa/rules/packs/build.md` QA-RULES §6). The entries from the 2026-11-04 Antigravity assignment were logged directly and reviewed by the owner at the end, a one-off exception that does not apply to new findings. Numbers are stable IDs (code cites `FINDINGS.md #N`), so gaps are removed findings.
-Stack: `@copilotkit/vue`/`runtime` 1.91.0 (npm latest, CI 2026-12-07), `vue` 3.5.47 (declared ^3.5.42), `vite` 8.4.1 (declared ^8.2.2), `tsx` 4.23.15, backend `ag-ui-antigravity` 0.2.1, `google-antigravity` 0.1.24, `google-genai` 3.7.0, Node 26.7.0, npm 12, Windows 11. Docs: https://docs.copilotkit.ai/vue/google-antigravity (snapshot 2026-11-18)
+Stack: `@copilotkit/vue`/`runtime` 1.92.0 (npm latest, CI 2026-12-09), `vue` 3.5.47 (declared ^3.5.42), `vite` 8.4.2 (declared ^8.2.2), `tsx` 4.23.15, backend `ag-ui-antigravity` 0.2.1, `google-antigravity` 0.1.24, `google-genai` 3.8.0, Node 26.7.0, npm 12, Windows 11. Docs: https://docs.copilotkit.ai/vue/google-antigravity (snapshot 2026-11-18)
 
 ## Dev blockers (seen with `npm run dev` and normal use of the page)
 
