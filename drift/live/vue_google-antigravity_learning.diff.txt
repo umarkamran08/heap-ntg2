@@ -1,0 +1,15 @@
+- Copy this prompt into your coding agent to inspect your existing app and configure Automatic Learning for one focused workflow. Prefer to work through the setup yourself? Follow the manual steps below.
+- For agent setup, use the [Mastra](/vue/google-antigravity/intelligence/learned-skills#mastra), [LangGraph TypeScript](/vue/google-antigravity/intelligence/learned-skills#langgraph-typescript), or [LangGraph Python](/vue/google-antigravity/intelligence/learned-skills#langgraph-python) example. The delivery guide also covers [Google ADK](/vue/google-antigravity/intelligence/learned-skills#google-adk), [BuiltInAgent](/vue/google-antigravity/intelligence/learned-skills#builtinagent), and [Microsoft Agent Framework](/vue/google-antigravity/intelligence/learned-skills#microsoft-agent-framework).
+-     3. Open your project in [CopilotKit Intelligence](https://dashboard.operations.copilotkit.ai/) and make sure that Learning is available.
+-   Open Inspector on localhost. Go to **Automatic Learning**.
+-   Review published Skills, their supporting Insights, and the Thread evidence
++ 
++ <Callout type="warn" title="Not offered on current plans">
++   Automatic Learning is not offered on current CopilotKit Intelligence plans, cloud-hosted or self-hosted. Skills you already published keep reaching your agent. See [Skill delivery](/vue/google-antigravity/intelligence/learned-skills).
++ </Callout>
++ The setup prompt reports that Automatic Learning is not offered right now. It changes nothing in your project.
++ For agent setup, use the [Mastra](/vue/google-antigravity/intelligence/learned-skills#mastra), [LangChain (JavaScript)](/vue/google-antigravity/intelligence/learned-skills#langchain-javascript), or [LangChain (Python)](/vue/google-antigravity/intelligence/learned-skills#langchain-python) example. The delivery guide also covers [Google ADK](/vue/google-antigravity/intelligence/learned-skills#google-adk), [BuiltInAgent](/vue/google-antigravity/intelligence/learned-skills#builtinagent), and [Microsoft Agent Framework](/vue/google-antigravity/intelligence/learned-skills#microsoft-agent-framework).
++     3. Open your project in [CopilotKit Intelligence](https://dashboard.operations.copilotkit.ai/) and make sure that **Automatic Learning** is available. Current plans do not include it.
++   Open Inspector on localhost. Go to **Automatic Learning**. On current plans,
++   the pane shows that Automatic Learning is not offered. With Automatic Learning,
++   review published Skills, their supporting Insights, and the Thread evidence

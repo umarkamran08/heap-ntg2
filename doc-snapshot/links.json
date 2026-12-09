@@ -1,6 +1,6 @@
 {
  "root": "vue/google-antigravity",
- "savedAt": "2026-12-07",
+ "savedAt": "2026-12-09",
  "pages": {
   "/vue/google-antigravity/build-with-agents": [],
   "/vue/google-antigravity/custom-look-and-feel/slots": [],
@@ -94,6 +94,7 @@
    "/vue/google-antigravity/backend/runtime-endpoints",
    "/vue/google-antigravity/frontend-tools",
    "/vue/google-antigravity/headless-threads",
+   "/vue/google-antigravity/intelligence/learned-skills",
    "/vue/google-antigravity/intelligence/overview",
    "/vue/google-antigravity/intelligence/quickstart",
    "/vue/google-antigravity/learning",

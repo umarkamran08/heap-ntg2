@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T11:45:03.829Z",
+  "checkedAt": "2026-12-09T07:32:51.641Z",
   "root": "vue/google-antigravity",
   "state": "drift",
   "unknown": [],
@@ -8,7 +8,13 @@
       "docPath": "",
       "url": "https://docs.copilotkit.ai/vue/google-antigravity",
       "tracked": false,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "agentic-chat-ui",
@@ -26,7 +32,13 @@
       "docPath": "community-frameworks",
       "url": "https://docs.copilotkit.ai/vue/google-antigravity/community-frameworks",
       "tracked": false,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 5,
+      "removed": 1
     },
     {
       "docPath": "custom-look-and-feel/headless-ui",
@@ -116,13 +128,25 @@
       "url": "https://docs.copilotkit.ai/vue/google-antigravity/inspector",
       "tracked": true,
       "active": false,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 11,
+      "removed": 6
     },
     {
       "docPath": "learning",
       "url": "https://docs.copilotkit.ai/vue/google-antigravity/learning",
       "tracked": false,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "structure"
+      ],
+      "severity": "MEDIUM",
+      "added": 10,
+      "removed": 5
     },
     {
       "docPath": "multi-agent/subagents",
@@ -197,7 +221,14 @@
       "url": "https://docs.copilotkit.ai/vue/google-antigravity/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 113,
+      "removed": 127
     }
   ],
   "sidebar": {
@@ -213,5 +244,16 @@
       "how": "linked from /vue/google-antigravity/multi-agent/subagents"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+113 / -127)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }

@@ -18,10 +18,6 @@ useFrontendTool({
     const orders = await searchOrders(status);
     return JSON.stringify(orders);
   },
-  webmcp: {
-    annotations: {
-      readOnlyHint: true,
-    },
-  },
+  webmcp: true,
 });
 </script>

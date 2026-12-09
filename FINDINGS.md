@@ -19,7 +19,7 @@ Stack: `@copilotkit/vue`/`runtime` 1.91.0 (npm latest, CI 2026-12-07), `vue` 3.5
 - Doc: 'Rendering a live delegation log' says "On the frontend, the delegation log is a reactive render of the `delegations` slot." with no code; the page's Code tab shows only `page.tsx` / `delegation-log.tsx` (React) and links the React showcase (showcase/integrations/google-antigravity/src/app/demos/subagents). / Result: the supervisor replies, but a Vue reader has no delegation-log component to render, so no log shows.
 
 ## Minor notes
-- #46 [WebMCP](https://docs.copilotkit.ai/vue/google-antigravity/webmcp): `searchOrders()` is the reader's own API and is never defined; WebMCP itself needs Chrome 149 or the flag. Since 2026-12-07 the "Keep one tool private" snippet is React only (`DeleteOrder.tsx`, `@copilotkit/react-core/v2`); the prose says the option is the same for Vue `useFrontendTool`.
+- #46 [WebMCP](https://docs.copilotkit.ai/vue/google-antigravity/webmcp): `searchOrders()` is the reader's own API and is never defined; WebMCP itself needs Chrome 149 or the flag. Since 2026-12-09 the page is rewritten: `OrderSearch.vue` uses `webmcp: true`; the `webmcp: false` and annotations snippets are bare `tsx` fragments with no Vue wrapper.
 - #19 Tool Rendering: backend snippet calls build() and SYSTEM_PROMPT and lists 3 tools it never shows; works with get_weather on your own agent
 - #47 Sub-Agents (minor part): subagents.py imports httpx, not in the install step; agents._common comes from the linked showcase
 - #5 Frontend Tools: `zod` is imported but no Vue install step adds it. It resolves only transitively (3.25.76).
