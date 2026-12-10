@@ -1,29 +1,19 @@
 {
  "clip": "ANTIGRAVITY-vue-04-SharedStateRendering",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is Render Agent State in Your App, for Antigravity on Vue, and umm, there's a problem on it I want to show."
+   "text": "I'm on the Render Agent State page, Antigravity on Vue, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "Here it says if the backend owns the state, set it up in the shared state setup, but no backend code is on this page."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And this test step needs the agent to mark an item done, and no tool that writes items is given anywhere."
+   "text": "It says to ask the agent to mark this item as done, but, uh, the page has no agent code that can do it."
   },
   {
    "at": "+",
-   "text": "So the agent half of this, you'd be guessing, the canvas has nothing to show."
-  },
-  {
-   "at": "notepad",
-   "text": "Frontend's here, but whatever writes the items, umm, isn't."
-  },
-  {
-   "at": "+",
-   "text": "That's what I wanted to flag."
+   "text": "So please add the backend for this. Thank you."
   }
  ],
  "page": "shared-state-rendering"

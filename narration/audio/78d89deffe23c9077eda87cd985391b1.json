@@ -1,0 +1,11 @@
+{
+ "text": "It says to ask the agent to mark this item as done, but, uh, the page has no agent code that can do it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.471,
+ "file": "78d89deffe23c9077eda87cd985391b1.mp3",
+ "clip": "ANTIGRAVITY-vue-04-SharedStateRendering",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

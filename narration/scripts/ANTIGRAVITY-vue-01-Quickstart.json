@@ -1,73 +1,19 @@
 {
  "clip": "ANTIGRAVITY-vue-01-Quickstart",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Vue quickstart for Google Antigravity, and umm, there's a problem on it I want to show."
+   "text": "This is the Vue quickstart for Google Antigravity, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "This callout says if you already have an agent, go use your framework's quickstart, but uh, that's this exact page."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And the only runtime here registers CopilotKit's own built in agent with an OpenAI model, umm, nothing for Antigravity at all."
+   "text": "So the agent here is, uh, the built-in one, and the Antigravity setup isn't on the page."
   },
   {
    "at": "+",
-   "text": "No backend, no install step for it either."
-  },
-  {
-   "at": "ide",
-   "text": "Ok so here's the Vue app, umm, everything from the doc copied in."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
-  },
-  {
-   "at": "+",
-   "text": "There's the package file, and the server with the built in agent, just like the page has it."
-  },
-  {
-   "at": "added",
-   "text": "This file hooking the Antigravity agent into the runtime isn't on the page, so uh, I had to write it myself."
-  },
-  {
-   "at": "+",
-   "text": "Then the main file and the app component, umm, both straight from the doc, nothing changed there."
-  },
-  {
-   "at": "+",
-   "text": "So apart from that one agent file, uh, it's exactly what the page gives you."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's run it."
-  },
-  {
-   "at": "action",
-   "text": "I'm sending it a quick message, umm, just asking it what this app can do."
-  },
-  {
-   "at": "sent",
-   "text": "Let's see, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still going."
-  },
-  {
-   "at": "result",
-   "text": "It does answer, but only because of the agent wiring I added myself."
-  },
-  {
-   "at": "notepad",
-   "text": "So the quickstart should connect a Vue app to Antigravity, it only sets up the built in agent, and the Antigravity part you have to guess."
-  },
-  {
-   "at": "+",
-   "text": "So, uh, that needs looking at, thanks."
+   "text": "Please add that part. Thank you."
   }
  ],
  "page": "quickstart"

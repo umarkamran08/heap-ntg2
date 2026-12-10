@@ -1,25 +1,19 @@
 {
  "clip": "ANTIGRAVITY-vue-20-SubAgents",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, here's the Sub-Agents page for Antigravity, the Vue version, and uh, there's a gap on it I want to show."
+   "text": "This is the Sub-Agents page, Antigravity on Vue, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "This is where the delegation log should be, and it's a sentence, no Vue code. The only code for it is React."
+   "text": "In the code tab, the delegation log is, uh, written in React, there's no Vue code for it."
   },
   {
    "at": "+",
-   "text": "So a Vue app has nothing to render the log with, and that's the main feature here."
-  },
-  {
-   "at": "notepad",
-   "text": "Short of it, the log only exists in React."
-  },
-  {
-   "at": "+",
-   "text": "Have a look, thanks."
+   "text": "So please add the Vue version. Thank you."
   }
  ],
  "page": "subagents"

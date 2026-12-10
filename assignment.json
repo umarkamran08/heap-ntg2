@@ -138,12 +138,12 @@
    "child": false,
    "docPath": "quickstart",
    "reachable": "in-content",
-   "status": "❌",
+   "status": "⚠️",
    "findings": [
     9
    ],
    "notes": [
-    "Issue: only CopilotKit's BuiltInAgent is wired; no step connects an Antigravity agent."
+    "Issue: works, but only on the built-in agent; the Antigravity setup is missing."
    ],
    "block": null,
    "links": [
@@ -164,12 +164,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "use your framework's quickstart for the runtime wiring so",
-      "caption": "The Antigravity Vue quickstart sends agent owners to their framework quickstart, i.e. this page"
-     },
-     {
       "text": "default: new BuiltInAgent({",
-      "caption": "The only runtime on the page registers BuiltInAgent (OpenAI), no Antigravity agent"
+      "caption": "Only the built-in agent; the Antigravity setup is missing"
      }
     ],
     "note": [
@@ -552,12 +548,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "define it in the shared-state setup for that framework",
-      "caption": "points at a backend setup the page never gives; no backend code on the page"
-     },
-     {
       "text": "Ask the agent to mark the prototype item as done.",
-      "caption": "the page's test step needs an agent tool that writes items; none is given"
+      "caption": "No agent tool that writes items is given"
      }
     ],
     "note": [
@@ -794,8 +786,9 @@
     "level": 1,
     "evidence": [
      {
-      "text": "On the frontend, the delegation log is a reactive render of the",
-      "caption": "no Vue frontend code for the delegation log"
+      "text": "import React from \"react\";",
+      "clickTab": "Code > delegation-log.tsx",
+      "caption": "The delegation log code is React, no Vue version"
      }
     ],
     "note": [
