@@ -1,0 +1,11 @@
+{
+ "text": "But here the runtime registers the built-in agent. So the chat works, but it's not talking to an Antigravity agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.316,
+ "file": "08a665bd947c2703d5ec22a379a14d66.mp3",
+ "clip": "ANTIGRAVITY-vue-01-Quickstart",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -150,9 +150,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-01-Quickstart",
-     "loom": "https://www.loom.com/share/f9c74779843c42b7911bbe2625988aa0",
+     "loom": "https://www.loom.com/share/29177736093b4a3085fac920a0d134e5",
      "narration": "narration/scripts/ANTIGRAVITY-vue-01-Quickstart.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -164,8 +164,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "use your framework's quickstart for the runtime wiring",
+      "select": "use your framework's quickstart for the runtime wiring"
+     },
+     {
       "text": "default: new BuiltInAgent({",
-      "caption": "Only the built-in agent; the Antigravity setup is missing"
+      "caption": "Only the built-in agent; the Antigravity setup is missing",
+      "select": "default: new BuiltInAgent({"
      }
     ],
     "note": [
@@ -533,9 +538,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-04-SharedStateRendering",
-     "loom": "https://www.loom.com/share/79a5d3bf9ff3402382a49dc7c05e22aa",
+     "loom": "https://www.loom.com/share/d9c32451d94c459da9673d0277b66e56",
      "narration": "narration/scripts/ANTIGRAVITY-vue-04-SharedStateRendering.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -771,9 +776,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-20-SubAgents",
-     "loom": "https://www.loom.com/share/b1138e2458a94a0ca4a5dc9e0386d313",
+     "loom": "https://www.loom.com/share/c0717ab68fe849f7af82926a0512225b",
      "narration": "narration/scripts/ANTIGRAVITY-vue-20-SubAgents.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
