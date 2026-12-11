@@ -9,11 +9,15 @@
   },
   {
    "at": "evidence",
-   "text": "So the agent here is, uh, the built-in one, and the Antigravity setup isn't on the page."
+   "text": "So this note says, if you've got your own agent, use your framework's quickstart for the runtime wiring. And that's, uh, this page."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But here the runtime registers the built-in agent. So the chat works, but it's not talking to an Antigravity agent."
   },
   {
    "at": "+",
-   "text": "Please add that part. Thank you."
+   "text": "Please add the Antigravity part. Thank you."
   }
  ],
  "page": "quickstart"

@@ -164,8 +164,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "use your framework's quickstart for the runtime wiring",
+      "select": "use your framework's quickstart for the runtime wiring"
+     },
+     {
       "text": "default: new BuiltInAgent({",
-      "caption": "Only the built-in agent; the Antigravity setup is missing"
+      "caption": "Only the built-in agent; the Antigravity setup is missing",
+      "select": "default: new BuiltInAgent({"
      }
     ],
     "note": [
