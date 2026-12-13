@@ -69,6 +69,12 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-11-29 (, inspector)
 
+## 2026-12-13 (, community-frameworks, learning)
+
+- (root): LOW prose (+1 / -1)
+- community-frameworks: LOW prose (+5 / -1)
+- learning: MEDIUM structure (+10 / -5)
+
 ## 2026-12-09 (webmcp, inspector)
 
 - inspector: LOW prose (+11 / -6)
