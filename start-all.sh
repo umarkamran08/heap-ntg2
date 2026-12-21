@@ -40,11 +40,11 @@ mkdir -p backend/.antigravity-data/ws backend/.antigravity-data/sessions
 
 # 2. runtime, 3. Vite
 cd my-copilot-app
-(PORT=8146 $PTYRUN ../logs/runtime-8146.log --name "npx tsx server.v1.ts" -- npx tsx server.v1.ts) &  # HARNESS: V1 runtime
-(PORT=8147 $PTYRUN ../logs/runtime-8147.log --name "npx tsx server.v2.ts" -- npx tsx server.v2.ts) &  # HARNESS: V2 runtime
-(PORT=8148 $PTYRUN ../logs/runtime-8148.log --name "npx tsx server.v3.ts" -- npx tsx server.v3.ts) &  # HARNESS: V3 runtime
-(PORT=8149 $PTYRUN ../logs/runtime-8149.log --name "npx tsx server.v4.ts" -- npx tsx server.v4.ts) &  # HARNESS: V4 runtime
-(PORT=8164 $PTYRUN ../logs/runtime-8164.log --name "npx tsx server.threads.ts" -- npx tsx server.threads.ts) &  # CHANGED: port 8164 (was 8154, clashed with antigravity/react-native). HARNESS: Threads runtime with CopilotKitIntelligence (needs CPK_INTELLIGENCE_API_KEY: env, or my-copilot-app/.env.intelligence)
-(PORT=8140 AGENT_URL="$AGENT_URL" $PTYRUN ../logs/runtime-8140.log --name "npx tsx server.antigravity.ts" -- npx tsx server.antigravity.ts) &
+($PTYRUN ../logs/runtime-8146.log --name "npx tsx server.v1.ts" -- PORT=8146 npx tsx server.v1.ts) &  # HARNESS: V1 runtime
+($PTYRUN ../logs/runtime-8147.log --name "npx tsx server.v2.ts" -- PORT=8147 npx tsx server.v2.ts) &  # HARNESS: V2 runtime
+($PTYRUN ../logs/runtime-8148.log --name "npx tsx server.v3.ts" -- PORT=8148 npx tsx server.v3.ts) &  # HARNESS: V3 runtime
+($PTYRUN ../logs/runtime-8149.log --name "npx tsx server.v4.ts" -- PORT=8149 npx tsx server.v4.ts) &  # HARNESS: V4 runtime
+($PTYRUN ../logs/runtime-8164.log --name "npx tsx server.threads.ts" -- PORT=8164 npx tsx server.threads.ts) &  # CHANGED: port 8164 (was 8154, clashed with antigravity/react-native). HARNESS: Threads runtime with CopilotKitIntelligence (needs CPK_INTELLIGENCE_API_KEY: env, or my-copilot-app/.env.intelligence)
+(AGENT_URL="$AGENT_URL" $PTYRUN ../logs/runtime-8140.log --name "npx tsx server.antigravity.ts" -- PORT=8140 npx tsx server.antigravity.ts) &
 ($PTYRUN ../logs/vite-5140.log --name "npm run dev" -- npm run dev) &
 wait

@@ -1,8 +1,6 @@
 /**
- * CLI recordings: none for Google Antigravity.
- *
- * `npx copilotkit@latest init --framework antigravity` fails on CLI 4.33.1 with
- * `Unsupported framework "antigravity"` (FINDINGS.md #2), so there's no scaffold flow to film.
+ * CLI recordings: none for Antigravity + Vue. This section's docs give no CLI scaffold command
+ * (`copilotkit init --framework antigravity` is on the React quickstart only).
  * The exports stay because cli-capture.ts, cli-render.ts and core/doctor.ts import them.
  */
 import { tmpdir } from 'node:os';
@@ -10,6 +8,7 @@ import { join } from 'node:path';
 import { type DistributionConfig } from '../core/cli/distribute';
 import { defineCliFlows, defineCliVideos } from '../core/cli/flow';
 
+/** Unused: no flow here scaffolds an app to copy. */
 export const CLI_DISTRIBUTION: DistributionConfig = {
   source: join(tmpdir(), 'antigravity-cli-unused'),
   targets: [],
