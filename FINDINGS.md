@@ -46,5 +46,6 @@ Stack: `@copilotkit/vue`/`runtime` 1.93.1 (npm latest, CI 2026-12-21), `vue` 3.5
 - #43 Pausing the Agent for Input / Headless Interrupts: runtime-url /api/copilotkit 404 on Vite, and the backend section is prose only (works with the quickstart agent, which picks up the frontend tool)
 - #51 State streaming links are dead: Shared State, Render agent state in your app and Agent Read-Only Context link `/vue/shared-state/streaming` (308 to the LangGraph Python page), Sub-Agents links `/vue/google-antigravity/shared-state/streaming` (308 back to Shared State); the page is gone (2026-11-18).
 - #45 Governed Actions: no backend shown: nothing makes the agent call approve_governed_action or emit an interrupt with metadata.action; executeSideEffect in handleApproval undefined
+- #45 Governed Actions (card): the page says "The approval card shows the action, its reference, and its arguments", but the `GovernedActionCard.vue` it gives for the tool-call path renders only the summary and the two buttons.
 
 ## Build-only (`vue-tsc` / `vite build`; `npm run dev` runs fine)

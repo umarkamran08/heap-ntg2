@@ -707,7 +707,8 @@
     45
    ],
    "notes": [
-    "Note: approved action never runs; the page gives no backend with send_email."
+    "Note: approved action never runs; the page gives no backend with send_email.",
+    "Note: page says the approval card shows the reference and arguments; its card code shows only the summary."
    ],
    "block": null,
    "links": [

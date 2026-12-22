@@ -3,9 +3,9 @@
  * faulty doc text drag-selected, then the hurried Notepad note. Problem text: FINDINGS.md entries.
  * Evidence texts were checked against the rendered doc pages (2026-11-10).
  */
-import { type Page } from 'playwright';
+import { type Locator, type Page } from 'playwright';
 import { type ActionContext, type PageActionHandler, type PageRecordConfig } from '../core/types';
-import { runStandardAction, sendPrompt } from '../core/actions';
+import { DEFAULT_ASSISTANT_MESSAGE_SELECTOR, runStandardAction, sendPrompt } from '../core/actions';
 import { sleep } from '../core/overlays/cursor';
 import { FINDING_NOTES, writeFindingNote } from './antigravity.actions';
 import { glideClick, glideTo } from '../core/glide-click';
@@ -151,37 +151,67 @@ export const runThreadsDrawerAction: PageActionHandler = async (page, config, ro
   await sleep(3000);
 };
 
-/** Headless Threads: chat once, the useThreads list shows it, selecting another row switches the chat, and back. */
+/** The take's second conversation on Headless Threads (the first is the page's own prompt). */
+const SECOND_THREAD_PROMPT = 'tell me about coral reefs';
+
+/**
+ * Headless Threads: two conversations made in this take (the page shows no "new thread" button, so the second one
+ * starts after a page reload), then switch to the first and back; each must show its own messages.
+ * HARNESS (2026-12-22): it used to click any older row. The one it hit, "Second thread about tide pools", was left by
+ * an earlier run with no reply, and opening it showed CopilotKit's "Agent run failed" popup. The popup is never
+ * closed or hidden: seen on this take's own threads, it fails the take.
+ */
 export const runHeadlessThreadsAction: PageActionHandler = async (page, config, root, ctx) => {
-  await runStandardAction(page, config, root, ctx);
   // The doc's ThreadSidebar: <li><button>{name}</button><button>Rename</button><button>Archive</button><button>Delete</button></li>
   const rows = page.locator('li:has(> button:text-is("Rename")) > button:first-child');
-  const listed = await rows.first().waitFor({ state: 'visible', timeout: 45000 }).then(() => true).catch(() => false);
+  // The list is sorted by recent activity, so the first row with a prompt's text is this take's own.
+  const row = (prompt: string) => rows.filter({ hasText: prompt.slice(0, 20) }).first();
+  const bubble = (prompt: string) => page.getByText(prompt).and(page.locator(':not(li *)')).first(); // the message, not the row named after it
+  const reply = page.locator(DEFAULT_ASSISTANT_MESSAGE_SELECTOR).filter({ hasText: /\S/ }).last();
+  const seen = (l: Locator, ms: number) => l.waitFor({ state: 'visible', timeout: ms }).then(() => true).catch(() => false);
+  const runFailed = async (when: string) => {
+    const shown = await page.getByText('Agent run failed').first().isVisible().catch(() => false);
+    void checkpoint('no-run-error', `no "Agent run failed" popup ${when}`, async () => !shown);
+    if (shown) ctx.fail(`"Agent run failed" popup ${when}.`);
+  };
+
+  await runStandardAction(page, config, root, ctx);
+  const listed = await seen(row(config.prompt), 45000);
   void checkpoint('thread', 'the useThreads list shows the thread (Rename / Archive / Delete row)', async () => `${await rows.count()} row(s)`, {
     ok: () => listed,
   });
   if (!listed) {
-    ctx.fail('The chat ran, but the useThreads list shows no threads.');
+    ctx.fail('The chat ran, but the useThreads list shows no thread for it.');
     return;
   }
-  await sleep(4000); // the thread name fills in
-  const userBubble = page.getByText(config.prompt, { exact: false }).first();
-  const other = rows.filter({ hasNotText: promptHead(config) });
-  if ((await other.count()) > 0) {
-    mark('click', 'other thread');
-    await glideClick(page, other.first());
-    const switched = await userBubble.waitFor({ state: 'hidden', timeout: 20000 }).then(() => true).catch(() => false);
-    void checkpoint('switch', 'selecting another thread switches the chat away from this one', async () => switched);
-    if (!switched) ctx.fail('Selecting another thread did not switch the chat.');
-    await sleep(3000);
+  await runFailed('after the first conversation');
+  await sleep(2000);
+
+  mark('click', 'reload the page (new thread)');
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await seen(rows.first(), 45000);
+  await sleep(2000);
+  await runStandardAction(page, { ...config, prompt: SECOND_THREAD_PROMPT }, root, ctx);
+  const second = await seen(row(SECOND_THREAD_PROMPT), 45000);
+  void checkpoint('second-thread', 'the second conversation is listed as its own thread', async () => second);
+  if (!second) {
+    ctx.fail('The second conversation is not listed as its own thread.');
+    return;
   }
-  mark('click', 'reopen thread');
-  const mine = rows.filter({ hasText: promptHead(config) });
-  await glideClick(page, (await mine.count()) > 0 ? mine.first() : rows.first());
-  const replayed = await userBubble.waitFor({ state: 'visible', timeout: 20000 }).then(() => true).catch(() => false);
-  void checkpoint('replay', 'selecting the thread replays its history', () => probeText(page.getByText(config.prompt, { exact: false })));
-  if (!replayed) ctx.fail('Selecting the thread did not replay its conversation.');
-  await sleep(4000);
+  await runFailed('after the second conversation');
+  await sleep(2000);
+
+  for (const [prompt, other, label] of [[config.prompt, SECOND_THREAD_PROMPT, 'first'], [SECOND_THREAD_PROMPT, config.prompt, 'second']]) {
+    mark('click', `${label} thread`);
+    await glideClick(page, row(prompt));
+    const replayed = await seen(bubble(prompt), 20000) && await seen(reply, 20000);
+    const left = await bubble(other).isHidden().catch(() => true);
+    void checkpoint(`replay-${label}`, `clicking the ${label} thread shows its own messages`, () => probeText(reply), { ok: () => replayed && left });
+    if (!replayed || !left) ctx.fail(`Clicking the ${label} thread did not show its messages.`);
+    await sleep(3000);
+    await runFailed(`on the ${label} thread`);
+  }
+  await sleep(2000);
 };
 
 /**
