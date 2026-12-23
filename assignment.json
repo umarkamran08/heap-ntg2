@@ -499,7 +499,9 @@
     27,
     51
    ],
-   "notes": [],
+   "notes": [
+    "Note: The page gives `SharedWorkspace.vue` as two separate blocks; you have to join them yourself for the button to work."
+   ],
    "block": null,
    "links": [
     {

@@ -38,7 +38,7 @@ Stack: `@copilotkit/vue`/`runtime` 1.93.1 (npm latest, CI 2026-12-21), `vue` 3.5
 - #24 MCP Apps: server snippet: `agent` never defined
 - #25 Shared State: backend snippet calls build(...) which the page never defines or imports (same as React #8)
 - #26 Shared State: set_notes snippet uses experimental_get_state/experimental_set_state without imports
-- #27 Shared State: two separate blocks both titled src/components/SharedWorkspace.vue; the second (setTone) uses agent and WorkspaceState it never defines, merge is left to the reader
+- #27 Shared State: the page gives `src/components/SharedWorkspace.vue` as two separate blocks; the second (`setTone`, the button) uses `agent` and `WorkspaceState` from the first, so the reader has to join them for the button to work
 - #35 Agent Read-Only Context: the agent only sees useAgentContext with experimental_app_context=True on AntigravityAgent, plus a system prompt telling the model to call get_app_context; the page mentions neither (works with both; owner 2026-11-23)
 - #36 Agent Read-Only Context: page shows no backend code at all
 - #39 Human in the Loop: hitl.py imports agents._common.build, never published
