@@ -17,6 +17,7 @@ import {
   runUseInterruptAction,
   runMcpAppsAction,
   runNewFindingAction,
+  runSharedStateAction,
   runThreadsDrawerAction,
 } from './new-pages.actions';
 import { runWebmcpDevtoolsAction } from './webmcp-devtools';
@@ -29,6 +30,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   hitl: runHitlAction,
   'use-interrupt': runUseInterruptAction,
   'headless-interrupts': runHeadlessInterruptAction,
+  'shared-state': runSharedStateAction,
   webmcp: runWebmcpDevtoolsAction, // Chrome DevTools' WebMCP pane lists and runs searchOrders; no chat message
   // Threads pages with the Intelligence key (2026-11-10).
   'mcp-apps': runMcpAppsAction,

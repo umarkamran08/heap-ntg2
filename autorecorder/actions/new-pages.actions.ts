@@ -8,7 +8,7 @@ import { type ActionContext, type PageActionHandler, type PageRecordConfig } fro
 import { DEFAULT_ASSISTANT_MESSAGE_SELECTOR, runStandardAction, sendPrompt } from '../core/actions';
 import { sleep } from '../core/overlays/cursor';
 import { FINDING_NOTES, writeFindingNote } from './antigravity.actions';
-import { glideClick, glideTo } from '../core/glide-click';
+import { glideClick, glideTo, visibleWithin } from '../core/glide-click';
 import { checkpoint, mark, probeText } from '../core/timeline';
 import { voiceGate } from '../core/voice';
 
@@ -98,6 +98,31 @@ export const runHitlAction: PageActionHandler = async (page, config, _root, ctx)
     if (!grew) ctx.warn('No agent reply after picking a time');
     await sleep(2000);
   }
+};
+
+/** Asked after the click; it never names the tone, so only the shared state can give the answer. */
+const TONE_PROMPT = 'which answer tone did i pick in the app';
+
+/** Shared State, both ways: the agent writes a note the UI shows, then the UI's button writes a preference the agent reads. */
+export const runSharedStateAction: PageActionHandler = async (page, config, root, ctx) => {
+  await runStandardAction(page, config, root, ctx);
+  const note = page.locator('ul').first().locator('li').filter({ hasText: /green/i }).first();
+  const noted = await visibleWithin(note, 10_000);
+  void checkpoint('note', 'the note the agent saved shows in the app', () => probeText(note), { ok: () => noted });
+  if (!noted) {
+    ctx.fail('The agent replied, but its note never showed in the app.');
+    return;
+  }
+  await glideTo(page, note, 1500);
+  mark('click', 'Prefer concise answers');
+  await glideClick(page, page.getByRole('button', { name: 'Prefer concise answers' }));
+  await sleep(1200);
+  await runStandardAction(page, { ...config, prompt: TONE_PROMPT }, root, ctx);
+  const reply = page.locator(DEFAULT_ASSISTANT_MESSAGE_SELECTOR).filter({ hasText: /\S/ }).last();
+  const text = (await reply.textContent().catch(() => '')) ?? '';
+  const read = /concise/i.test(text);
+  void checkpoint('tone', 'the agent names the tone set by the button (concise)', () => text, { ok: () => read });
+  if (!read) ctx.fail(`The agent did not see the preference set in the app: "${text.trim().slice(0, 120)}"`);
 };
 
 // ---------------------------------------------------------------------------------------------

@@ -53,9 +53,13 @@ export const PAGES = definePages([
     route: '/shared-state',
     ideFile: 'my-copilot-app/src/components/v3/SharedWorkspace.vue',
     startLine: 1,
-    endLine: 23,
+    endLine: 38,
+    // Our own comments on the join, each selected and held ~2 s so a viewer can read that the doc never shows it.
+    ideAddedText: [
+      '// HARNESS: joined for this demo, not in the doc: the doc gives setTone and its button (below)',
+      "<!-- HARNESS: joined for this demo, not in the doc: button from the doc's second block -->",
+    ],
     extraTabs: [
-      { filePath: 'my-copilot-app/src/components/v3/SharedWorkspaceWrite.vue', startLine: 1, endLine: 18 },
       { filePath: 'backend/shared_state_main.py', startLine: 15, endLine: 38 },
     ],
     prompt: 'Please remember that my favourite colour is green.',
