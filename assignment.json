@@ -150,9 +150,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-01-Quickstart",
-     "loom": "https://www.loom.com/share/7e9bff2846fc4a8cb177dfbe9adcf5a9",
+     "loom": "https://www.loom.com/share/03750a7d96424c80b99281d0646a96d1",
      "narration": "narration/scripts/ANTIGRAVITY-vue-01-Quickstart.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -201,9 +201,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-06-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/637bd94c7fa64ba5b1c1749e4f3859b5",
+     "loom": "https://www.loom.com/share/a459f50f1c954da2b7f2ecd73f6c6fa5",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -231,9 +231,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-07-Slots",
-     "loom": "https://www.loom.com/share/9b66b3045c2a475e824aa699b3fc2986",
+     "loom": "https://www.loom.com/share/c8cad1cce1fb48e6bebb985b4fc36b12",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -261,9 +261,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-08-HeadlessUi",
-     "loom": "https://www.loom.com/share/d6ae3cc1f30b41af84cdfa434ff047d3",
+     "loom": "https://www.loom.com/share/a67568ae60b54b5b993d714ec83dde47",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -321,8 +321,8 @@
    "links": [
     {
      "clip": "ANTIGRAVITY-vue-11-HeadlessThreads",
-     "loom": "https://www.loom.com/share/0cb3b9297c1049e0bcf559dc1014cc45",
-     "filmed": "2026-12-22"
+     "loom": "https://www.loom.com/share/9ce90c3db8084a5bb0483112b3c1ae18",
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -353,9 +353,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-02-FrontendTools",
-     "loom": "https://www.loom.com/share/9cac348f078d497cb56d595fa120c0a3",
+     "loom": "https://www.loom.com/share/78a6a1aae24144a28378e036482b288f",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -382,9 +382,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-12-ToolBased",
-     "loom": "https://www.loom.com/share/d136ac9cef3b48febdd920b33a21df06",
+     "loom": "https://www.loom.com/share/bdb18003aad54856ba098311ce2a52c4",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -415,9 +415,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-13-ToolRendering",
-     "loom": "https://www.loom.com/share/cf037ae05d554fe9af6cee947ae9fe90",
+     "loom": "https://www.loom.com/share/448bd0e10f2d45f4bb2ef3ac1e8c0b60",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -446,9 +446,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-14-McpApps",
-     "loom": "https://www.loom.com/share/9fd444963d5d4e11b175ac078d4326a6",
+     "loom": "https://www.loom.com/share/e19af112663240299fc76605dd94fe04",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -507,9 +507,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-03-SharedState",
-     "loom": "https://www.loom.com/share/6ba2e31b59ba49f3ba18a094bf0c12fa",
+     "loom": "https://www.loom.com/share/d270de7083bb4a01a9430d6183e14a40",
      "narration": null,
-     "filmed": "2026-12-23"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -540,9 +540,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-04-SharedStateRendering",
-     "loom": "https://www.loom.com/share/3b8014cfa156488c934c9a9d93af7fce",
+     "loom": "https://www.loom.com/share/8bdad59f442d42018509506c5ba61ac0",
      "narration": "narration/scripts/ANTIGRAVITY-vue-04-SharedStateRendering.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -589,9 +589,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-05-SharedStateReadonly",
-     "loom": "https://www.loom.com/share/abd853ca360a49dc812490f6b9fc46eb",
+     "loom": "https://www.loom.com/share/0128138077854689ae5a0ffab916f68b",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -620,9 +620,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-15-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/6234ec48bc9f4952ab6456c6c08c3c6f",
+     "loom": "https://www.loom.com/share/8f73cb82e3594ba8aebc4be1280d1bd5",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -684,9 +684,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-17-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/0f53ce818d524228aacd3f1f94d40a7f",
+     "loom": "https://www.loom.com/share/f8067f06d53b4d5f8b9b184bb8ffd38e",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -717,9 +717,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-18-GovernedActions",
-     "loom": "https://www.loom.com/share/47bb7736b3334441a9a1feaa34d3b48d",
+     "loom": "https://www.loom.com/share/eb52c1b0ec844fe48d160a2b0d2d7a03",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -747,8 +747,8 @@
     {
      "text": "WebMCP - Vue",
      "clip": "ANTIGRAVITY-vue-19-WebMcp",
-     "loom": "https://www.loom.com/share/03d2473246f34256b2e44b87fd833485",
-     "filmed": "2026-12-23"
+     "loom": "https://www.loom.com/share/7ed0f012ae174fb2ab388774e678976b",
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
@@ -779,9 +779,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-vue-20-SubAgents",
-     "loom": "https://www.loom.com/share/4ab47420062a4483980f7506820d5470",
+     "loom": "https://www.loom.com/share/bd9676378ed0496697f2d8f8b61e3a8b",
      "narration": "narration/scripts/ANTIGRAVITY-vue-20-SubAgents.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "review": {
