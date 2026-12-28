@@ -133,6 +133,10 @@ export const runSharedStateAction: PageActionHandler = async (page, config, root
 const DRAWER_ROW = 'copilotkit-threads-drawer li[role="option"][data-thread-id]';
 const promptHead = (config: PageRecordConfig) => config.prompt.slice(0, 24);
 
+/** The prompt's bubble in the chat (never the thread's row in the sidebar, which has the same text). */
+const chatPrompt = (page: Page, config: PageRecordConfig) =>
+  page.locator('[data-testid="copilot-user-message"]').filter({ hasText: config.prompt });
+
 /** Threads Drawer: chat once, the thread is listed, New Conversation resets the chat, the row replays it. */
 export const runThreadsDrawerAction: PageActionHandler = async (page, config, root, ctx) => {
   await page.locator('copilotkit-threads-drawer').first().waitFor({ state: 'attached', timeout: 30000 }).catch(() => {});
@@ -155,7 +159,7 @@ export const runThreadsDrawerAction: PageActionHandler = async (page, config, ro
   await glideTo(page, page.locator(DRAWER_ROW).first(), 2000);
   mark('click', 'New Conversation');
   await glideClick(page, page.getByText('New Conversation', { exact: true }).first());
-  const userBubble = page.getByText(config.prompt, { exact: false }).first();
+  const userBubble = chatPrompt(page, config).first();
   const reset = await userBubble.waitFor({ state: 'hidden', timeout: 15000 }).then(() => true).catch(() => false);
   void checkpoint('new', '"New Conversation" clears the chat', async () => reset);
   if (!reset) ctx.fail('"New Conversation" did not reset the chat.');
@@ -164,7 +168,7 @@ export const runThreadsDrawerAction: PageActionHandler = async (page, config, ro
   const mine = page.locator(DRAWER_ROW).filter({ hasText: promptHead(config) });
   await glideClick(page, (await mine.count()) > 0 ? mine.first() : page.locator(DRAWER_ROW).first());
   const replayed = await userBubble.waitFor({ state: 'visible', timeout: 20000 }).then(() => true).catch(() => false);
-  void checkpoint('replay', 'selecting the thread replays its history', () => probeText(page.getByText(config.prompt, { exact: false })));
+  void checkpoint('replay', 'selecting the thread replays its history', () => probeText(chatPrompt(page, config)));
   if (!replayed) ctx.fail('Selecting the thread in the drawer did not replay its conversation.');
   await sleep(2500);
   // The page's own "New conversation" toolbar button (useCopilotChatConfiguration().startNewThread()).
